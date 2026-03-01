@@ -1,0 +1,11 @@
+C:\Users\jessi\Projects\ClassLibraryProjects\StringLibrary\bin\Release\net10.0\StringLibrary.deps.json
+C:\Users\jessi\Projects\ClassLibraryProjects\StringLibrary\bin\Release\net10.0\StringLibrary.dll
+C:\Users\jessi\Projects\ClassLibraryProjects\StringLibrary\bin\Release\net10.0\StringLibrary.pdb
+C:\Users\jessi\Projects\ClassLibraryProjects\StringLibrary\obj\Release\net10.0\StringLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jessi\Projects\ClassLibraryProjects\StringLibrary\obj\Release\net10.0\StringLibrary.AssemblyInfoInputs.cache
+C:\Users\jessi\Projects\ClassLibraryProjects\StringLibrary\obj\Release\net10.0\StringLibrary.AssemblyInfo.cs
+C:\Users\jessi\Projects\ClassLibraryProjects\StringLibrary\obj\Release\net10.0\StringLibrary.csproj.CoreCompileInputs.cache
+C:\Users\jessi\Projects\ClassLibraryProjects\StringLibrary\obj\Release\net10.0\StringLibrary.dll
+C:\Users\jessi\Projects\ClassLibraryProjects\StringLibrary\obj\Release\net10.0\refint\StringLibrary.dll
+C:\Users\jessi\Projects\ClassLibraryProjects\StringLibrary\obj\Release\net10.0\StringLibrary.pdb
+C:\Users\jessi\Projects\ClassLibraryProjects\StringLibrary\obj\Release\net10.0\ref\StringLibrary.dll

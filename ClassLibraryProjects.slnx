@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ShowCase/ShowCase.csproj" />
+  <Project Path="StringLibraryTest/StringLibraryTest.csproj" />
+</Solution>
